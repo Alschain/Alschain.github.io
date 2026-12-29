@@ -118,10 +118,6 @@
 
 .banner {
   background-color: #0e1d3a;
-  background-position: center 15% !important;
-}
-
-.header-inner[style*="70vh"] .banner {
   background-position: center 54% !important;
 }
 
@@ -705,7 +701,7 @@ mjx-container[display="true"],
 /* Experience Timeline */
 .about-timeline {
   position: relative;
-  margin: 1.25rem 0 1.75rem;
+  margin: 1.25rem 0 1.75rem 0.75rem;
   padding-left: 1.5rem;
   border-left: 2px solid var(--line-color);
 }
