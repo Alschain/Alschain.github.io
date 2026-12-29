@@ -112,7 +112,12 @@
   opacity: 0.88;
 }
 
+.header-inner {
+  background-color: #0e1d3a;
+}
+
 .banner {
+  background-color: #0e1d3a;
   background-position: center 15% !important;
 }
 
